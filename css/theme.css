@@ -1,0 +1,364 @@
+/* ==========================================================================
+   GODREJ DMIC — LUXURY THEME SYSTEM
+   Default: Obsidian Emerald & Champagne Gold (data-theme="dark")
+   Alternate: Ivory Emerald & Gold (data-theme="light")
+   ========================================================================== */
+
+/* --- THEME TOGGLE BUTTON --- */
+.theme-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    background: rgba(16, 185, 129, 0.14);
+    color: #f8fafc;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin-left: 12px;
+    white-space: nowrap;
+}
+
+.theme-toggle-btn:hover {
+    background: #d4af37;
+    color: #0b1114;
+    border-color: #d4af37;
+    transform: translateY(-1px);
+}
+
+[data-theme="light"] .theme-toggle-btn {
+    background: rgba(6, 78, 59, 0.08);
+    color: #064e3b;
+    border-color: rgba(6, 78, 59, 0.35);
+}
+
+[data-theme="light"] .theme-toggle-btn:hover {
+    background: #064e3b;
+    color: #ffffff;
+}
+
+/* --- TOAST NOTIFICATION --- */
+.site-toast {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 99999;
+    max-width: 380px;
+    padding: 16px 22px;
+    border-radius: 10px;
+    background: #064e3b;
+    color: #ffffff;
+    border: 1px solid #d4af37;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.45;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.site-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ==========================================================================
+   LIGHT MODE PALETTE (Emerald Forest & Champagne Gold — fresh alternate)
+   ========================================================================== */
+[data-theme="light"] {
+    --primary: #064e3b;
+    --primary-light: #0f766e;
+    --secondary: #b8860b;
+    --secondary-light: #d4af37;
+    --gold: #c9a227;
+    --light: #f4f7f5;
+    --dark: #10201b;
+    --gray: #4b5e58;
+    --gray-light: #dbe5e0;
+    --white: #ffffff;
+    --border: rgba(6, 78, 59, 0.14);
+}
+
+[data-theme="light"] .hero,
+[data-theme="light"] .cta-section {
+    background-image: linear-gradient(135deg, rgba(6, 78, 59, 0.9) 0%, rgba(11, 28, 24, 0.78) 100%), url('../images/godrej-dmic-cover.webp') !important;
+}
+
+/* ==========================================================================
+   DARK LUXURY MODE (DEFAULT: Obsidian Charcoal + Deep Emerald + Gold)
+   ========================================================================== */
+[data-theme="dark"] {
+    --primary: #10b981;
+    --primary-light: #34d399;
+    --secondary: #d4af37;
+    --secondary-light: #e5c45c;
+    --gold: #d4af37;
+    --light: #111b1e;
+    --dark: #f1f5f9;
+    --gray: #94a3b8;
+    --gray-light: #1e2d33;
+    --white: #0b1114;
+    --surface-1: #0b1114;
+    --surface-2: #111b1e;
+    --surface-3: #162328;
+    --border: rgba(212, 175, 55, 0.18);
+    --shadow: 0 12px 38px rgba(0, 0, 0, 0.45);
+    --shadow-hover: 0 22px 55px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="dark"] body {
+    background-color: var(--surface-1) !important;
+    color: #e2e8f0 !important;
+}
+
+/* Header & Navigation */
+[data-theme="dark"] header {
+    background: rgba(11, 17, 20, 0.94) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border) !important;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+[data-theme="dark"] header .logo a,
+[data-theme="dark"] header .logo span {
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] nav ul li a {
+    color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] nav ul li a:hover,
+[data-theme="dark"] nav ul li a.active {
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] .mobile-menu-btn {
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] .mega-menu,
+[data-theme="dark"] .project-sub-header {
+    background: var(--surface-2) !important;
+    border-color: var(--border) !important;
+    color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .project-sub-nav a {
+    color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .project-sub-nav a:hover,
+[data-theme="dark"] .project-sub-nav a.active {
+    color: #d4af37 !important;
+}
+
+/* Hero Section */
+[data-theme="dark"] .hero {
+    background-image: linear-gradient(135deg, rgba(6, 26, 22, 0.92) 0%, rgba(11, 17, 20, 0.80) 100%), url('../images/godrej-dmic-cover.webp') !important;
+}
+
+[data-theme="dark"] .hero h1,
+[data-theme="dark"] .hero p,
+[data-theme="dark"] .hero .hero-subtitle {
+    color: #f8fafc !important;
+}
+
+/* Sections & Surfaces */
+[data-theme="dark"] section {
+    background-color: var(--surface-1);
+    color: #e2e8f0;
+}
+
+[data-theme="dark"] section:nth-of-type(even),
+[data-theme="dark"] .location-section,
+[data-theme="dark"] .amenities-section,
+[data-theme="dark"] .faq-section,
+[data-theme="dark"] .highlights-section {
+    background-color: var(--surface-2) !important;
+    color: #e2e8f0 !important;
+}
+
+/* Headings & Typography */
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] .section-title {
+    color: #f8fafc !important;
+}
+
+[data-theme="dark"] .section-title span,
+[data-theme="dark"] .eyebrow,
+[data-theme="dark"] .location-tag,
+[data-theme="dark"] .highlight-number,
+[data-theme="dark"] .price-amount {
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] p,
+[data-theme="dark"] li,
+[data-theme="dark"] td,
+[data-theme="dark"] dd,
+[data-theme="dark"] .subtitle,
+[data-theme="dark"] .faq-answer p {
+    color: #cbd5e1 !important;
+}
+
+/* Cards, Boxes, Tables, Accordions */
+[data-theme="dark"] .card,
+[data-theme="dark"] .highlight-card,
+[data-theme="dark"] .amenity-card,
+[data-theme="dark"] .price-card,
+[data-theme="dark"] .floorplan-box,
+[data-theme="dark"] .invest-card,
+[data-theme="dark"] .builder-card,
+[data-theme="dark"] .faq-item,
+[data-theme="dark"] .contact-form-box,
+[data-theme="dark"] .contact-info-box,
+[data-theme="dark"] .modal-content,
+[data-theme="dark"] .location-card,
+[data-theme="dark"] .connectivity-card,
+[data-theme="dark"] .infra-card,
+[data-theme="dark"] .loc-card,
+[data-theme="dark"] .loc-stat,
+[data-theme="dark"] .loc-pill,
+[data-theme="dark"] .overview-card,
+[data-theme="dark"] .spec-card,
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] [class*="-card"],
+[data-theme="dark"] [class*="-box"] {
+    background-color: var(--surface-3) !important;
+    border: 1px solid var(--border) !important;
+    color: #e2e8f0 !important;
+    box-shadow: var(--shadow) !important;
+}
+
+[data-theme="dark"] .faq-question {
+    background-color: var(--surface-3) !important;
+    color: #f8fafc !important;
+}
+
+[data-theme="dark"] .faq-item.active .faq-question {
+    color: #d4af37 !important;
+}
+
+/* Tables */
+[data-theme="dark"] table {
+    background-color: var(--surface-3) !important;
+    border-color: var(--border) !important;
+}
+
+[data-theme="dark"] thead,
+[data-theme="dark"] th {
+    background-color: #064e3b !important;
+    color: #ffffff !important;
+    border-color: var(--border) !important;
+}
+
+[data-theme="dark"] tr:nth-child(even) td {
+    background-color: rgba(255, 255, 255, 0.025) !important;
+}
+
+[data-theme="dark"] td {
+    border-color: var(--border) !important;
+}
+
+/* Buttons */
+[data-theme="dark"] .btn,
+[data-theme="dark"] .btn-gold {
+    background: linear-gradient(135deg, #d4af37, #b89122) !important;
+    color: #0b1114 !important;
+    font-weight: 700 !important;
+}
+
+[data-theme="dark"] .btn:hover,
+[data-theme="dark"] .btn-gold:hover {
+    background: linear-gradient(135deg, #e5c45c, #d4af37) !important;
+    box-shadow: 0 8px 28px rgba(212, 175, 55, 0.35) !important;
+}
+
+[data-theme="dark"] .btn-primary {
+    background: #059669 !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .btn-primary:hover {
+    background: #10b981 !important;
+}
+
+[data-theme="dark"] .btn-outline {
+    background: transparent !important;
+    border: 2px solid #d4af37 !important;
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] .btn-outline:hover {
+    background: #d4af37 !important;
+    color: #0b1114 !important;
+}
+
+/* Forms & Inputs */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select,
+[data-theme="dark"] .form-control {
+    background-color: #0b1114 !important;
+    color: #f8fafc !important;
+    border: 1px solid rgba(212, 175, 55, 0.3) !important;
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+    color: #64748b !important;
+}
+
+[data-theme="dark"] input:focus,
+[data-theme="dark"] textarea:focus,
+[data-theme="dark"] select:focus {
+    border-color: #10b981 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Footer */
+[data-theme="dark"] footer {
+    background: #060a0c !important;
+    border-top: 1px solid var(--border) !important;
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] footer h3,
+[data-theme="dark"] footer h4 {
+    color: #d4af37 !important;
+}
+
+[data-theme="dark"] footer a {
+    color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] footer a:hover {
+    color: #10b981 !important;
+}
+
+/* Ensure icons stand out */
+[data-theme="dark"] .fas,
+[data-theme="dark"] .fab,
+[data-theme="dark"] .far {
+    color: inherit;
+}
+
+/* Mobile Nav Panel in Dark Mode */
+@media (max-width: 991px) {
+    [data-theme="dark"] nav#main-nav {
+        background-color: #0b1114 !important;
+        border-top: 1px solid var(--border) !important;
+    }
+}

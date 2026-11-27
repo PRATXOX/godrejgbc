@@ -1,0 +1,958 @@
+/* ====== PROJECT SUB HEADER ====== */
+
+        .project-sub-header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .project-sub-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+            min-height: 58px;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+
+        .project-sub-nav::-webkit-scrollbar {
+            display: none;
+        }
+
+        .project-sub-nav a {
+            display: flex;
+            align-items: center;
+            height: 58px;
+            padding: 0 18px;
+            color: var(--dark);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            transition: all 0.25s ease;
+        }
+
+        .project-sub-nav a:hover {
+            color: var(--secondary);
+            border-bottom-color: var(--secondary);
+        }
+
+        .project-sub-nav a.active {
+            color: var(--secondary);
+            border-bottom-color: var(--secondary);
+        }
+
+        .sub-nav-btn {
+            margin-left: 12px;
+            padding: 10px 18px;
+            border: 0;
+            border-radius: 6px;
+            background: var(--secondary);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.25s ease;
+        }
+
+        .sub-nav-btn:hover {
+            transform: translateY(-1px);
+            opacity: 0.92;
+        }
+
+        /* ====== MOBILE ====== */
+
+        @media (max-width: 768px) {
+            .project-sub-nav {
+                justify-content: flex-start;
+                min-height: 52px;
+            }
+            .project-sub-nav a {
+                height: 52px;
+                padding: 0 14px;
+                font-size: 13px;
+            }
+            .sub-nav-btn {
+                margin-left: 8px;
+                margin-right: 8px;
+                padding: 9px 14px;
+                font-size: 12px;
+            }
+        }
+
+/* === EXTRACTED SECTION STYLES === */
+
+/* =====================================================
+   GODREJ DMIC GREATER NOIDA
+   LOCATION SECTION
+===================================================== */
+
+            .location-section {
+                padding: 90px 0;
+                background: #f7f7f5;
+                color: #222;
+            }
+
+            .location-section .container {
+                width: min(1180px, calc(100% - 40px));
+                margin: 0 auto;
+            }
+
+            /* =====================================================
+   HEADER
+===================================================== */
+
+            .location-header {
+                max-width: 850px;
+                margin: 0 auto 55px;
+                text-align: center;
+            }
+
+            .section-kicker,
+            .content-label {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 12px;
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 1.4px;
+                text-transform: uppercase;
+                color: #555;
+            }
+
+            .location-header .section-title {
+                margin: 0 0 15px;
+                font-size: clamp(30px, 4vw, 44px);
+                line-height: 1.15;
+                font-weight: 700;
+            }
+
+            .location-header .section-subtitle {
+                margin: 0 auto;
+                color: #686868;
+                font-size: 16px;
+                line-height: 1.75;
+            }
+
+            /* =====================================================
+   LOCATION INTRO
+===================================================== */
+
+            .location-intro {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                min-height: 570px;
+                background: #fff;
+                border-radius: 18px;
+                overflow: hidden;
+                box-shadow: 0 15px 50px rgba(0, 0, 0, 0.07);
+                margin-bottom: 80px;
+            }
+
+            /* =====================================================
+   LOCATION IMAGE
+===================================================== */
+
+            .location-image {
+                position: relative;
+                min-height: 570px;
+                overflow: hidden;
+            }
+
+            .location-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.6s ease;
+            }
+
+            .location-image:hover img {
+                transform: scale(1.04);
+            }
+
+            .location-image::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient( to top, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.15) 65%, rgba(0, 0, 0, 0.02));
+            }
+
+            .location-image-overlay {
+                position: absolute;
+                z-index: 2;
+                left: 38px;
+                right: 38px;
+                bottom: 38px;
+                color: #fff;
+            }
+
+            .location-badge {
+                display: inline-flex;
+                align-items: center;
+                gap: 7px;
+                padding: 9px 14px;
+                margin-bottom: 18px;
+                border-radius: 50px;
+                background: rgba(255, 255, 255, 0.14);
+                border: 1px solid rgba(255, 255, 255, 0.25);
+                backdrop-filter: blur(8px);
+                font-size: 12px;
+                font-weight: 600;
+            }
+
+            .location-image-overlay h3 {
+                max-width: 480px;
+                margin: 0 0 10px;
+                font-size: 30px;
+                line-height: 1.25;
+            }
+
+            .location-image-overlay p {
+                margin: 0;
+                font-size: 14px;
+                opacity: 0.88;
+                color: #fff;
+            }
+
+            /* =====================================================
+   LOCATION OVERVIEW
+===================================================== */
+
+            .location-overview {
+                padding: 52px 50px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .location-overview h3 {
+                margin: 0 0 22px;
+                font-size: 32px;
+                line-height: 1.25;
+            }
+
+            .location-overview p {
+                margin: 0 0 17px;
+                color: #666;
+                font-size: 14px;
+                line-height: 1.8;
+            }
+
+            .location-overview strong {
+                color: #222;
+            }
+
+            /* =====================================================
+   LOCATION STATS
+===================================================== */
+
+            .location-stats {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+                margin-top: 15px;
+            }
+
+            .location-stat {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                padding: 15px;
+                border: 1px solid #e8e8e8;
+                border-radius: 9px;
+                background: #fafafa;
+            }
+
+            .stat-icon {
+                width: 40px;
+                height: 40px;
+                flex: 0 0 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 8px;
+                background: #ededed;
+                color: #333;
+            }
+
+            .location-stat strong {
+                display: block;
+                margin-bottom: 3px;
+                font-size: 13px;
+            }
+
+            .location-stat span {
+                display: block;
+                color: #777;
+                font-size: 11px;
+            }
+
+            /* =====================================================
+   MINI HEADING
+===================================================== */
+
+            .section-mini-heading {
+                margin-bottom: 30px;
+            }
+
+            .section-mini-heading.center {
+                text-align: center;
+            }
+
+            .section-mini-heading span {
+                display: block;
+                margin-bottom: 8px;
+                font-size: 11px;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                color: #777;
+            }
+
+            .section-mini-heading h3 {
+                margin: 0;
+                font-size: 30px;
+            }
+
+            /* =====================================================
+   LOCATION CARDS
+===================================================== */
+
+            .location-highlights-section {
+                margin-bottom: 80px;
+            }
+
+            .location-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 18px;
+            }
+
+            .location-card {
+                position: relative;
+                padding: 30px;
+                min-height: 270px;
+                background: #fff;
+                border: 1px solid #e9e9e9;
+                border-radius: 12px;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .location-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            }
+
+            .location-card-icon {
+                width: 48px;
+                height: 48px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 20px;
+                border-radius: 10px;
+                background: #f0f0f0;
+                font-size: 18px;
+            }
+
+            .location-card h4 {
+                margin: 0 0 10px;
+                font-size: 20px;
+            }
+
+            .location-card p {
+                margin: 0 0 20px;
+                color: #707070;
+                font-size: 13px;
+                line-height: 1.7;
+            }
+
+            .card-tag {
+                display: inline-block;
+                padding: 6px 10px;
+                border-radius: 4px;
+                background: #f2f2f2;
+                color: #666;
+                font-size: 10px;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: .7px;
+            }
+
+            /* =====================================================
+   CONNECTIVITY SECTION
+===================================================== */
+
+            .connectivity-section {
+                margin-bottom: 80px;
+                padding: 50px;
+                background: #fff;
+                border-radius: 15px;
+                border: 1px solid #e9e9e9;
+            }
+
+            .connectivity-heading {
+                display: flex;
+                justify-content: space-between;
+                gap: 50px;
+                align-items: end;
+                margin-bottom: 35px;
+            }
+
+            .connectivity-heading h3 {
+                margin: 0;
+                font-size: 30px;
+            }
+
+            .connectivity-heading>p {
+                max-width: 450px;
+                margin: 0;
+                color: #707070;
+                font-size: 13px;
+                line-height: 1.7;
+            }
+
+            .connectivity-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .connectivity-item {
+                display: flex;
+                gap: 16px;
+                padding: 20px;
+                border: 1px solid #ededed;
+                border-radius: 9px;
+                background: #fafafa;
+            }
+
+            .connectivity-icon {
+                width: 42px;
+                height: 42px;
+                flex: 0 0 42px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: #ededed;
+                border-radius: 8px;
+            }
+
+            .connectivity-item h4 {
+                margin: 0 0 5px;
+                font-size: 15px;
+            }
+
+            .connectivity-item p {
+                margin: 0;
+                color: #777;
+                font-size: 12px;
+                line-height: 1.6;
+            }
+
+            /* =====================================================
+   DESTINATION TABLE
+===================================================== */
+
+            .destination-section {
+                margin-bottom: 80px;
+            }
+
+            .destination-table {
+                overflow: hidden;
+                border: 1px solid #e5e5e5;
+                border-radius: 12px;
+                background: #fff;
+            }
+
+            .destination-row {
+                display: grid;
+                grid-template-columns: 260px 1fr;
+                border-bottom: 1px solid #ededed;
+            }
+
+            .destination-row:last-child {
+                border-bottom: 0;
+            }
+
+            .destination-row>div {
+                padding: 19px 22px;
+                color: #666;
+                font-size: 13px;
+                line-height: 1.6;
+            }
+
+            .destination-head {
+                background: #222;
+            }
+
+            .destination-head>div {
+                color: #fff;
+                font-weight: 600;
+            }
+
+            .destination-name {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                font-weight: 700;
+                color: #222 !important;
+            }
+
+            .destination-name i {
+                width: 25px;
+                text-align: center;
+            }
+
+            /* =====================================================
+   LOCAL INFRASTRUCTURE
+===================================================== */
+
+            .local-infrastructure {
+                display: grid;
+                grid-template-columns: 1.05fr .95fr;
+                min-height: 450px;
+                overflow: hidden;
+                margin-bottom: 80px;
+                border-radius: 15px;
+                background: #fff;
+                border: 1px solid #e5e5e5;
+            }
+
+            .infrastructure-content {
+                padding: 50px;
+            }
+
+            .infrastructure-content h3 {
+                margin: 0 0 15px;
+                font-size: 30px;
+            }
+
+            .infrastructure-content>p {
+                margin: 0 0 30px;
+                color: #707070;
+                font-size: 14px;
+                line-height: 1.7;
+            }
+
+            .infrastructure-list {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 18px;
+            }
+
+            .infrastructure-list>div {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            .infrastructure-list i {
+                margin-top: 3px;
+                width: 28px;
+                color: #555;
+            }
+
+            .infrastructure-list strong {
+                display: block;
+                margin-bottom: 4px;
+                font-size: 13px;
+            }
+
+            .infrastructure-list small {
+                display: block;
+                color: #777;
+                font-size: 11px;
+                line-height: 1.5;
+            }
+
+            .infrastructure-image {
+                position: relative;
+                min-height: 450px;
+                overflow: hidden;
+            }
+
+            .infrastructure-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+
+            .infrastructure-caption {
+                position: absolute;
+                left: 25px;
+                right: 25px;
+                bottom: 25px;
+                z-index: 2;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 12px 15px;
+                border-radius: 7px;
+                background: rgba(0, 0, 0, .65);
+                color: #fff;
+                font-size: 12px;
+            }
+
+            /* =====================================================
+   WHY LOCATION
+===================================================== */
+
+            .why-location {
+                margin-bottom: 80px;
+            }
+
+            .why-location-header {
+                margin-bottom: 35px;
+            }
+
+            .why-location-header h3 {
+                margin: 0;
+                font-size: 30px;
+            }
+
+            .why-location-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 18px;
+            }
+
+            .why-item {
+                position: relative;
+                padding: 28px;
+                border-radius: 10px;
+                background: #fff;
+                border: 1px solid #e8e8e8;
+            }
+
+            .why-item>span {
+                display: block;
+                margin-bottom: 17px;
+                color: #aaa;
+                font-size: 12px;
+                font-weight: 700;
+            }
+
+            .why-item h4 {
+                margin: 0 0 9px;
+                font-size: 17px;
+            }
+
+            .why-item p {
+                margin: 0;
+                color: #707070;
+                font-size: 12px;
+                line-height: 1.7;
+            }
+
+            /* =====================================================
+   MAP
+===================================================== */
+
+            .location-map-section {
+                margin-bottom: 60px;
+            }
+
+            .map-heading {
+                max-width: 700px;
+                margin-bottom: 25px;
+            }
+
+            .map-heading h3 {
+                margin: 0 0 10px;
+                font-size: 30px;
+            }
+
+            .map-heading p {
+                margin: 0;
+                color: #707070;
+                font-size: 14px;
+                line-height: 1.7;
+            }
+
+            .location-map {
+                width: 100%;
+                height: 470px;
+                overflow: hidden;
+                border-radius: 14px;
+                border: 1px solid #ddd;
+                background: #eee;
+            }
+
+            .location-map iframe {
+                width: 100%;
+                height: 100%;
+                border: 0;
+                display: block;
+            }
+
+            .map-note {
+                display: flex;
+                gap: 12px;
+                margin-top: 12px;
+                padding: 15px 18px;
+                background: #fff;
+                border: 1px solid #e7e7e7;
+                border-radius: 8px;
+            }
+
+            .map-note i {
+                margin-top: 3px;
+            }
+
+            .map-note p {
+                margin: 0;
+                color: #777;
+                font-size: 11px;
+                line-height: 1.6;
+            }
+
+            /* =====================================================
+   FINAL SUMMARY
+===================================================== */
+
+            .location-summary {
+                display: flex;
+                align-items: flex-start;
+                gap: 22px;
+                padding: 38px 42px;
+                margin-bottom: 20px;
+                border-radius: 12px;
+                background: #222;
+                color: #fff;
+            }
+
+            .location-summary p {
+                color: rgba(255, 255, 255, 0.8);
+            }
+
+            .summary-icon {
+                width: 50px;
+                height: 50px;
+                flex: 0 0 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, .12);
+            }
+
+            .location-summary h3 {
+                margin: 0 0 10px;
+                font-size: 23px;
+            }
+
+            .location-summary p {
+                max-width: 900px;
+                margin: 0;
+                color: rgba(255, 255, 255, .75);
+                font-size: 13px;
+                line-height: 1.8;
+            }
+
+            /* =====================================================
+   DISCLAIMER
+===================================================== */
+
+            .location-disclaimer {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 18px 20px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                background: #fff;
+            }
+
+            .location-disclaimer i {
+                margin-top: 3px;
+                color: #777;
+            }
+
+            .location-disclaimer p {
+                margin: 0;
+                color: #777;
+                font-size: 11px;
+                line-height: 1.7;
+            }
+
+            /* =====================================================
+   TABLET
+===================================================== */
+
+            @media (max-width: 991px) {
+                .location-section {
+                    padding: 70px 0;
+                }
+                .location-intro {
+                    grid-template-columns: 1fr;
+                }
+                .location-image {
+                    min-height: 500px;
+                }
+                .location-overview {
+                    padding: 40px;
+                }
+                .location-cards {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .connectivity-heading {
+                    display: block;
+                }
+                .connectivity-heading>p {
+                    margin-top: 15px;
+                }
+                .why-location-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .local-infrastructure {
+                    grid-template-columns: 1fr;
+                }
+                .infrastructure-image {
+                    min-height: 400px;
+                }
+            }
+
+            /* =====================================================
+   MOBILE
+===================================================== */
+
+            @media (max-width: 767px) {
+                .location-section {
+                    padding: 55px 0;
+                }
+                .location-section .container {
+                    width: min(100% - 25px, 600px);
+                }
+                .location-header {
+                    margin-bottom: 35px;
+                }
+                .location-header .section-title {
+                    font-size: 29px;
+                }
+                .location-header .section-subtitle {
+                    font-size: 14px;
+                }
+                .location-intro {
+                    margin-bottom: 55px;
+                    border-radius: 12px;
+                }
+                .location-image {
+                    min-height: 400px;
+                }
+                .location-image-overlay {
+                    left: 23px;
+                    right: 23px;
+                    bottom: 23px;
+                }
+                .location-image-overlay h3 {
+                    font-size: 24px;
+                }
+                .location-overview {
+                    padding: 30px 23px;
+                }
+                .location-overview h3 {
+                    font-size: 25px;
+                }
+                .location-stats {
+                    grid-template-columns: 1fr;
+                }
+                .location-highlights-section,
+                .connectivity-section,
+                .destination-section,
+                .local-infrastructure,
+                .why-location {
+                    margin-bottom: 55px;
+                }
+                .section-mini-heading h3,
+                .connectivity-heading h3,
+                .infrastructure-content h3,
+                .why-location-header h3,
+                .map-heading h3 {
+                    font-size: 25px;
+                }
+                .location-cards {
+                    grid-template-columns: 1fr;
+                }
+                .location-card {
+                    min-height: auto;
+                }
+                .connectivity-section {
+                    padding: 30px 20px;
+                }
+                .connectivity-grid {
+                    grid-template-columns: 1fr;
+                }
+                .destination-row {
+                    grid-template-columns: 1fr;
+                }
+                .destination-head {
+                    display: none;
+                }
+                .destination-row>div {
+                    padding: 13px 17px;
+                }
+                .destination-name {
+                    padding-bottom: 0 !important;
+                }
+                .infrastructure-content {
+                    padding: 30px 22px;
+                }
+                .infrastructure-list {
+                    grid-template-columns: 1fr;
+                }
+                .infrastructure-image {
+                    min-height: 300px;
+                }
+                .why-location-grid {
+                    grid-template-columns: 1fr;
+                }
+                .location-map {
+                    height: 350px;
+                }
+                .location-summary {
+                    padding: 28px 22px;
+                    gap: 15px;
+                }
+                .location-summary h3 {
+                    font-size: 20px;
+                }
+                .location-disclaimer {
+                    padding: 15px;
+                }
+            }
+
+            /* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+            @media (max-width: 420px) {
+                .location-image {
+                    min-height: 350px;
+                }
+                .location-image-overlay h3 {
+                    font-size: 21px;
+                }
+                .location-overview {
+                    padding: 25px 18px;
+                }
+                .location-card {
+                    padding: 24px;
+                }
+                .location-map {
+                    height: 300px;
+                }
+                .summary-icon {
+                    width: 42px;
+                    height: 42px;
+                    flex-basis: 42px;
+                }
+            }
